@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import "./App.css";
 
 const BOARD_SIZE = 20;
-import CatMeme from "../src/assets/CatMeme.JPG";
+import CatMeme from "../src/assets/CatMeme.jpg";
 
 type Position = { x: number; y: number };
 
